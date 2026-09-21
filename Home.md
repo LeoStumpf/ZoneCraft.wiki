@@ -1,1 +1,60 @@
-Welcome to the ZoneCraft wiki!
+# ZoneCraft
+
+ZoneCraft turns a map into a **deduction board**. Each thing you learn about where something
+is becomes a **zone** — a coloured region defined by a simple geometric rule. Stack the zones as
+**layers** over OpenStreetMap, and the area it could be in shrinks to where it has to be.
+
+There is **no login and no server**: every layer, object and setting lives in a local SQLite
+database on your phone. Android-first, iOS-ready, built with Flutter, free software under the
+AGPL.
+
+## For example
+
+1. *"They are within 2 km of the station."* — Add a **circle** there and set its radius.
+2. *"No, they are not."* — Press **Fill outside**. Now the zone is everywhere *except* that circle.
+3. Add a **layer per answer**. Where the colours overlap is what is left.
+
+## Getting the app
+
+- A closed test on Google Play is being prepared. Until it opens, **build it yourself** —
+  see [[Building]]; it takes one script and a connected Android phone.
+- Source: <https://github.com/LeoStumpf/ZoneCraft>. Issues and feature requests:
+  <https://github.com/LeoStumpf/ZoneCraft/issues>.
+
+## User guide
+
+| Page | What it covers |
+|---|---|
+| [[Getting Started]] | The first run, your first zone, how the screen is laid out |
+| [[Layer Types]] | The seven kinds of layer and what each one draws |
+| [[Map Controls]] | Every button on the map, and when it is there |
+| [[Map Modes and Gestures]] | View, select, add, draw, measure — and how the map moves |
+| [[Layers and Folders]] | The layers drawer, the active layer, every per-layer option, folders |
+| [[Importing from OpenStreetMap]] | Places, stations, borders, map features by name, GPX tracks |
+| [[Correcting a Place]] | Fixing an imported place by hand and telling OpenStreetMap |
+| [[Export and Backup]] | Saving your map to a file — the only backup there is |
+| [[Sharing a Position]] | Sending a place to someone and receiving one |
+| [[Offline and Map Cache]] | What works with no reception, and why nothing is downloaded ahead |
+| [[Settings]] | Every setting, in the order the app shows them |
+| [[Privacy and Permissions]] | What the app can and cannot know about you |
+| [[Known Limits and FAQ]] | Things that are deliberate, not faults |
+
+## Developer
+
+| Page | What it covers |
+|---|---|
+| [[Building]] | Prerequisites, the build script, every flag and environment variable |
+| [[Architecture]] | How the app is put together, and the rules that keep it that way |
+| [[Database and Migrations]] | The Drift schema, migrations, snapshots, the GeoJSON format |
+| [[Data Sources and Policies]] | What the app asks of OpenStreetMap's servers — for forkers and operators |
+| [[Continuous Integration and Releases]] | CI, where the signed builds are, how a release reaches Play |
+| [[Contributing]] | Licence, the header every file needs, the gate a change has to pass |
+
+---
+
+> **Transparency:** ZoneCraft was "vibe-coded" collaboratively with Claude (Anthropic's AI
+> assistant), which wrote much of the code under human direction.
+
+ZoneCraft is free software: GNU Affero General Public License, version 3 or later. See
+[LICENSE](https://github.com/LeoStumpf/ZoneCraft/blob/main/LICENSE). The map data is
+© OpenStreetMap contributors (ODbL).
