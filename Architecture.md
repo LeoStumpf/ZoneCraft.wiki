@@ -33,7 +33,7 @@ lib/
 android/app/src/main/kotlin/.../MainActivity.kt   the only platform code: one MethodChannel
 drift_schemas/   schema snapshots that guard the migrations
 scripts/         build.sh, screenshots.sh
-test/            unit tests + the guard tests listed in [[Contributing]]
+test/            unit tests + the guard tests listed in [Contributing](Contributing)
 ```
 
 ## The rendering contract
@@ -80,7 +80,7 @@ and a test says so.
 | `layerHasEditor` in `ui/object_summary.dart` — can this kind be selected? | Select-by-tapping's arming, the info chip's Edit | `selection_test.dart` keeps an explicit set of unselectable kinds |
 | `zoneCraftUserAgent` in `app_info.dart` | every HTTP call | `app_info_test.dart` (carries `kAppVersion`) |
 | the app id, written in five places no compiler compares | Gradle, Kotlin, the MethodChannel on both sides, the UA, the scripts | `app_id_test.dart` reads the files |
-| `parseDecimal` in `geo/coords.dart` | every number field | — (a rule, see [[Contributing]]) |
+| `parseDecimal` in `geo/coords.dart` | every number field | — (a rule, see [Contributing](Contributing)) |
 
 ## Controls that cannot act
 

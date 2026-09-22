@@ -61,4 +61,4 @@ deletes the copy; it cannot see anything else the sending app holds.
   re-fetched as you look.
 
 Developers: the format is a fixed point — `export → import → export` is byte-identical, and a
-test enforces it. See [[Database and Migrations]].
+test enforces it. See [Database and Migrations](Database-and-Migrations).

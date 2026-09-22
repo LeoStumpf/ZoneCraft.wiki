@@ -1,7 +1,7 @@
 # Layer types
 
 Each **layer** holds one kind of object, and you choose the kind when you add the layer.
-Layers can be grouped into **folders** (see [[Layers and Folders]]).
+Layers can be grouped into **folders** (see [Layers and Folders](Layers-and-Folders)).
 
 Five kinds are **regions**: they paint a single flat-coloured area. Overlapping objects within
 a layer never darken each other, and the layer's switch, **Fill outside**, fills everything
@@ -48,7 +48,7 @@ region to invert. On an empty layer the switch is greyed: there is nothing to in
 | **Borders layer** | *Download real district, city or country outlines once and keep them offline.* Administrative areas of one OSM `admin_level`, chosen when the layer is created. Whole relations come down and are assembled on the phone; **nothing is cut to the box** — it limits what is downloaded, not what is kept. Optional neighbour-distinct colouring and name plates; any area can be **converted to a freehand area** you can then edit. |
 
 Imports run once, on your explicit request, and are stored offline. They never refetch and
-never poll. [[Importing from OpenStreetMap]] has the details.
+never poll. [Importing from OpenStreetMap](Importing-from-OpenStreetMap) has the details.
 
 ## Every layer has an editor
 

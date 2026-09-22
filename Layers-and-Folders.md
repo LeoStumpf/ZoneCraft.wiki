@@ -9,12 +9,12 @@ that layer the **active** one — the layer that Add, the imports and the layer 
 
 The drawer also has:
 
-- **Add** — pick one of the seven [[Layer Types]]; the new layer becomes active. The same
+- **Add** — pick one of the seven [Layer Types](Layer-Types); the new layer becomes active. The same
   menu adds a **Folder** — *"Group layers to hide or invert together"* — see below.
 - **Map** — a pinned bottom row for the base map itself: hide it or dim it like any other
   layer. It can never be deleted or reordered.
-- **What the buttons do** — the guide to every [[map control|Map Controls]].
-- **OpenStreetMap outbox** — corrections saved for later (see [[Correcting a Place]]).
+- **What the buttons do** — the guide to every [map control](Map-Controls).
+- **OpenStreetMap outbox** — corrections saved for later (see [Correcting a Place](Correcting-a-Place)).
 - **Settings**.
 
 ## The active layer, without opening the drawer

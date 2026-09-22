@@ -61,14 +61,14 @@ flutter run                          # on a connected device
 migrations against a real SQLite database, the export round-trip, and a set of *guard* tests
 that read source files and fail when an invariant drifts — licence headers, the app id in
 its five places, the User-Agent, the manifest's intent filters, the tile-source policy). The
-[[Contributing]] page lists the ones a change is most likely to trip.
+[Contributing](Contributing) page lists the ones a change is most likely to trip.
 
 ## Verifying on a device
 
 A debug build installed with `--install --run` is the normal loop. A **release** build is
 signed with a different key and Android will not install it over the debug one; uninstalling
 takes the map with it (there is no backup), so test release builds on an emulator or a second
-device. See [[Continuous Integration and Releases]] for the bundletool recipe.
+device. See [Continuous Integration and Releases](Continuous-Integration-and-Releases) for the bundletool recipe.
 
 ## Screenshots
 

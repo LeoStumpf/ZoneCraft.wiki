@@ -32,7 +32,7 @@ not survive the next `build_runner` run.
 
 ## The gate
 
-Every push to `main` runs CI (see [[Continuous Integration and Releases]]), which is the same
+Every push to `main` runs CI (see [Continuous Integration and Releases](Continuous-Integration-and-Releases)), which is the same
 gate `scripts/build.sh` runs locally: the lockfile is honoured, `dart format`, `flutter
 analyze`, `flutter test`, then a **release** build. Run `scripts/build.sh --install --run`
 and look at the change on a device before you push — an emulator-less runner cannot tell
@@ -68,9 +68,9 @@ one fails fast rather than on a device. The ones you are most likely to meet:
   (`lib/ui/map_controls.dart`); the menus, sheets and guide all render those lists. Never add
   one inline.
 - **Schema changes are append-only** and must dump a snapshot — see
-  [[Database and Migrations]].
+  [Database and Migrations](Database-and-Migrations).
 - **A control that cannot act is greyed and says why when pressed**; a control the layer's
-  type can never use is hidden. See [[Architecture]].
+  type can never use is hidden. See [Architecture](Architecture).
 
 Planning notes and checklists are kept out of the repository (a local, gitignored
 `planning/` folder); the repo root carries only the public documents. The wiki you are reading

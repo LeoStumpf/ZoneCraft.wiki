@@ -37,7 +37,7 @@ place search through Nominatim, terrain tiles for ground height, and — only wh
 carries the app's name and version and nothing that identifies you.
 
 Details of what each service can see, and what the app asks of them in return, are in
-[[Data Sources and Policies]].
+[Data Sources and Policies](Data-Sources-and-Policies).
 
 ## Files
 

@@ -29,7 +29,7 @@ A build pointed at a tile provider of your own, **and** told that its terms allo
 pre-fetching, gets both the viewport prefetch and a **Download this area** button back. They
 are two separate switches on purpose: leaving OpenStreetMap does not by itself buy
 permission, since the commercial providers forbid pre-downloading on their cheaper plans too.
-See [[Building]] and [[Data Sources and Policies]].
+See [Building](Building) and [Data Sources and Policies](Data-Sources-and-Policies).
 
 ## When the map stops loading
 

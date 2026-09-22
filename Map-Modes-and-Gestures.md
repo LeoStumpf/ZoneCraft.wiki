@@ -28,7 +28,7 @@ map never zooms on its own from a tap.
   typeable; coordinates take one *"lat, lng"* field.
 - **Border outlines** are reshaped in a mode of their own (the area's editor → **Reshape outline**),
   because a boundary carries hundreds of vertices where a drawn area carries eight. A
-  reshaped outline is flagged as edited — see [[Importing from OpenStreetMap]].
+  reshaped outline is flagged as edited — see [Importing from OpenStreetMap](Importing-from-OpenStreetMap).
 - **Undo / redo** on the top row take back any change to the map, up to 50 steps, and each
   names the step it would undo. Pressing a button that only *explains* something, or sending
   a report, is not a step.

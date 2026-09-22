@@ -22,7 +22,7 @@ layer's *type* can never use is hidden rather than greyed.
 
 | Control | What it does | When it is there |
 |---|---|---|
-| **Download this area** | Stores the map around you for use with no reception. | Only in a build pointed at a provider whose terms allow downloading ahead. Never on OpenStreetMap's own servers — see [[Offline and Map Cache]]. |
+| **Download this area** | Stores the map around you for use with no reception. | Only in a build pointed at a provider whose terms allow downloading ahead. Never on OpenStreetMap's own servers — see [Offline and Map Cache](Offline-and-Map-Cache). |
 | **Go to place** | Type a town, street or landmark and the map moves there. It searches OpenStreetMap's own place index and changes nothing on your map. | Always. |
 | **Locate me** | Finds where you are and marks it, with the ground height there. Press again to take the mark away. | Always. Asks for location permission the first time, and only then. |
 | **Share my location** | Sends where you are to another app. | Always. |

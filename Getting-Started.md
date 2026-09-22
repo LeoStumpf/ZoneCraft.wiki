@@ -3,7 +3,7 @@
 ## The first run
 
 The first time ZoneCraft opens it shows a short welcome sheet — the same three-step example
-that is on the [[Home]] page — with two buttons: **What the buttons do** (a guide to every
+that is on the [Home](Home) page — with two buttons: **What the buttons do** (a guide to every
 control on the map, also reachable later from the layers menu) and **Start**. You can read
 the welcome again any time from **Settings → Tips → Show all tips again**.
 
@@ -27,7 +27,7 @@ Everything stays on the phone. There is no account, and nothing is uploaded.
 
 ## How the screen is laid out
 
-The map is full-bleed, with three groups of controls around it. [[Map Controls]] names
+The map is full-bleed, with three groups of controls around it. [Map Controls](Map-Controls) names
 every one of them; the short version:
 
 - **Across the top** — the layers menu, undo and redo, the active-layer chip, and a compass
@@ -51,8 +51,8 @@ fill, a hidden layer shows nothing. Press it anyway: it tells you why.
 
 ## Where to next
 
-- [[Layer Types]] — what the other six kinds of layer draw.
-- [[Map Modes and Gestures]] — selecting, editing, drawing and measuring.
-- [[Importing from OpenStreetMap]] — bringing real places, stations and borders into a layer.
-- [[Export and Backup]] — your map lives only on this phone; an export is the only
+- [Layer Types](Layer-Types) — what the other six kinds of layer draw.
+- [Map Modes and Gestures](Map-Modes-and-Gestures) — selecting, editing, drawing and measuring.
+- [Importing from OpenStreetMap](Importing-from-OpenStreetMap) — bringing real places, stations and borders into a layer.
+- [Export and Backup](Export-and-Backup) — your map lives only on this phone; an export is the only
   copy that survives.

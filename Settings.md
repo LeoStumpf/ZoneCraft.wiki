@@ -9,7 +9,7 @@ explanations.
 > fill turns solid. Set to 0 to disable.
 
 One radius in metres, for every region on the map. See *The uncertainty band* in
-[[Layer Types]].
+[Layer Types](Layer-Types).
 
 ## Offline map cache
 
@@ -18,7 +18,7 @@ One radius in metres, for every region on the map. See *The uncertainty band* in
 > look at.
 
 Shows **Cached map tiles: ‹size›** and offers **Clear cached map tiles**, which touches nothing
-but the tiles. See [[Offline and Map Cache]].
+but the tiles. See [Offline and Map Cache](Offline-and-Map-Cache).
 
 ## Import & export
 
@@ -33,7 +33,7 @@ And the warning that matters most in the whole app:
 > ZoneCraft or losing the phone takes it with them — an export is the only copy that
 > survives. Keep one somewhere safe.
 
-**Export** / **Import** — see [[Export and Backup]].
+**Export** / **Import** — see [Export and Backup](Export-and-Backup).
 
 ## Shared places
 
@@ -41,7 +41,7 @@ And the warning that matters most in the whole app:
 > or just the coordinates with the chat around them. Long-press anywhere on the map to share
 > a place back, or use the share button for where you are.
 
-**Paste coordinates** — see [[Sharing a Position]].
+**Paste coordinates** — see [Sharing a Position](Sharing-a-Position).
 
 ## Data
 
@@ -75,7 +75,7 @@ Collapsed by default. *"Point the app at your own map, import or search server."
 | **Place search** | A host name only, without `https://` or a path. |
 
 Each field shows its built-in default. Where a correction to OpenStreetMap is sent is
-deliberately **not** here — see [[Correcting a Place]].
+deliberately **not** here — see [Correcting a Place](Correcting-a-Place).
 
 ## Tips
 

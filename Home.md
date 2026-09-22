@@ -19,7 +19,7 @@ AGPL.
 ## Getting the app
 
 - A closed test on Google Play is being prepared. Until it opens, **build it yourself** —
-  see [[Building]]; it takes one script and a connected Android phone.
+  see [Building](Building); it takes one script and a connected Android phone.
 - Source: <https://github.com/LeoStumpf/ZoneCraft>. Issues and feature requests:
   <https://github.com/LeoStumpf/ZoneCraft/issues>.
 
@@ -27,30 +27,30 @@ AGPL.
 
 | Page | What it covers |
 |---|---|
-| [[Getting Started]] | The first run, your first zone, how the screen is laid out |
-| [[Layer Types]] | The seven kinds of layer and what each one draws |
-| [[Map Controls]] | Every button on the map, and when it is there |
-| [[Map Modes and Gestures]] | View, select, add, draw, measure — and how the map moves |
-| [[Layers and Folders]] | The layers drawer, the active layer, every per-layer option, folders |
-| [[Importing from OpenStreetMap]] | Places, stations, borders, map features by name, GPX tracks |
-| [[Correcting a Place]] | Fixing an imported place by hand and telling OpenStreetMap |
-| [[Export and Backup]] | Saving your map to a file — the only backup there is |
-| [[Sharing a Position]] | Sending a place to someone and receiving one |
-| [[Offline and Map Cache]] | What works with no reception, and why nothing is downloaded ahead |
-| [[Settings]] | Every setting, in the order the app shows them |
-| [[Privacy and Permissions]] | What the app can and cannot know about you |
-| [[Known Limits and FAQ]] | Things that are deliberate, not faults |
+| [Getting Started](Getting-Started) | The first run, your first zone, how the screen is laid out |
+| [Layer Types](Layer-Types) | The seven kinds of layer and what each one draws |
+| [Map Controls](Map-Controls) | Every button on the map, and when it is there |
+| [Map Modes and Gestures](Map-Modes-and-Gestures) | View, select, add, draw, measure — and how the map moves |
+| [Layers and Folders](Layers-and-Folders) | The layers drawer, the active layer, every per-layer option, folders |
+| [Importing from OpenStreetMap](Importing-from-OpenStreetMap) | Places, stations, borders, map features by name, GPX tracks |
+| [Correcting a Place](Correcting-a-Place) | Fixing an imported place by hand and telling OpenStreetMap |
+| [Export and Backup](Export-and-Backup) | Saving your map to a file — the only backup there is |
+| [Sharing a Position](Sharing-a-Position) | Sending a place to someone and receiving one |
+| [Offline and Map Cache](Offline-and-Map-Cache) | What works with no reception, and why nothing is downloaded ahead |
+| [Settings](Settings) | Every setting, in the order the app shows them |
+| [Privacy and Permissions](Privacy-and-Permissions) | What the app can and cannot know about you |
+| [Known Limits and FAQ](Known-Limits-and-FAQ) | Things that are deliberate, not faults |
 
 ## Developer
 
 | Page | What it covers |
 |---|---|
-| [[Building]] | Prerequisites, the build script, every flag and environment variable |
-| [[Architecture]] | How the app is put together, and the rules that keep it that way |
-| [[Database and Migrations]] | The Drift schema, migrations, snapshots, the GeoJSON format |
-| [[Data Sources and Policies]] | What the app asks of OpenStreetMap's servers — for forkers and operators |
-| [[Continuous Integration and Releases]] | CI, where the signed builds are, how a release reaches Play |
-| [[Contributing]] | Licence, the header every file needs, the gate a change has to pass |
+| [Building](Building) | Prerequisites, the build script, every flag and environment variable |
+| [Architecture](Architecture) | How the app is put together, and the rules that keep it that way |
+| [Database and Migrations](Database-and-Migrations) | The Drift schema, migrations, snapshots, the GeoJSON format |
+| [Data Sources and Policies](Data-Sources-and-Policies) | What the app asks of OpenStreetMap's servers — for forkers and operators |
+| [Continuous Integration and Releases](Continuous-Integration-and-Releases) | CI, where the signed builds are, how a release reaches Play |
+| [Contributing](Contributing) | Licence, the header every file needs, the gate a change has to pass |
 
 ---
 

@@ -51,7 +51,7 @@ API at any useful scale, and the stations are what you build zones from anyway.
 **Add** on a places layer offers a **hand-made category**: name it, pick an icon, and every
 tap places a marker of that kind. These are yours to move freely. An *imported* point, by
 contrast, records what OpenStreetMap returned — correcting one is a deliberate, flagged act;
-see [[Correcting a Place]].
+see [Correcting a Place](Correcting-a-Place).
 
 ## Borders layer
 
@@ -99,5 +99,5 @@ From the app's own About screen — *these are deliberate, not faults*:
 - Imports are snapshots, and do not refresh.
 - A border box has to reach a boundary, not sit inside one.
 
-[[Data Sources and Policies]] explains what each service asks of its users, and why the app
+[Data Sources and Policies](Data-Sources-and-Policies) explains what each service asks of its users, and why the app
 holds itself to it.

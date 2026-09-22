@@ -69,7 +69,7 @@ is only one OpenStreetMap), the outbox has **no timer, no flush-on-reconnect, no
 send-at-launch**, the text is a draft the user edits (no automated notes), the warning that
 it is for map data and not app feedback is shown every time, and the app holds itself to
 osm.org's own anonymous limits — warn at 5 notes a day, withdraw Send at 10. See
-[[Correcting a Place]].
+[Correcting a Place](Correcting-a-Place).
 
 **Attribution is the app's own chrome.** The credit is a permanently visible pill on the
 map — not `flutter_map`'s collapsed (i) — because ODbL attribution is a licence term rather

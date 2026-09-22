@@ -7,7 +7,7 @@ From the About screen:
 - **An import can take a minute, and can fail.** It goes to a volunteer-run service and is
   paced to about one request a second. A failure is kept as a retry row.
 - **The map is never downloaded ahead of what you look at.** OpenStreetMap's policy forbids
-  it. [[Offline and Map Cache]] explains, and how a build of your own can differ.
+  it. [Offline and Map Cache](Offline-and-Map-Cache) explains, and how a build of your own can differ.
 - **Imports are snapshots, and do not refresh.** Re-run the import if the world has changed;
   what the layer already holds is skipped.
 - **A border box has to reach a boundary, not sit inside one.** Whole areas come down, and
@@ -24,7 +24,7 @@ From the About screen:
   move its name plate, and **Convert to freehand area…** gives you a copy you can do anything
   with — but a borders layer is a snapshot, not a drawing.
 - **No cloud backup, and no sync between devices.** An export is the copy — see
-  [[Export and Backup]].
+  [Export and Backup](Export-and-Backup).
 - **Line geometry for transit is not fetched**; stations are.
 - Android labels a shared `.geojson` as an "unknown type" file. That is why ZoneCraft accepts
   those; it is not a fault of the file.
@@ -50,7 +50,7 @@ more. Tap the compass to go back to north.
 
 **Can I install the release build over my debug build?** No — they are signed with different
 keys, and Android refuses. Uninstalling takes the map with it (there is no backup), so export
-first. Developers: see [[Continuous Integration and Releases]].
+first. Developers: see [Continuous Integration and Releases](Continuous-Integration-and-Releases).
 
 **Can I run it against my own servers?** Yes — **Settings → Data sources** for tiles,
-Overpass and Nominatim at runtime; see [[Building]] for the build-time settings.
+Overpass and Nominatim at runtime; see [Building](Building) for the build-time settings.

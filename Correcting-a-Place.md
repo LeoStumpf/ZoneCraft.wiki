@@ -58,8 +58,8 @@ which is why the numbers are conservative.
 - **No retry, no batch, no timer.** A note that timed out may well have been filed; sending it
   again would file it twice. Nothing in the outbox is ever sent without a press.
 - **Nothing else leaves the phone.** A note carries what you typed and the position — no
-  identifier of you or your device. See [[Privacy and Permissions]].
+  identifier of you or your device. See [Privacy and Permissions](Privacy-and-Permissions).
 
 Developers: the note goes to `OSM_API_URL`, a build-time setting; point it at
 `https://master.apis.dev.openstreetmap.org` when testing, so a volunteer never has to close a
-note filed to see whether a button works. See [[Building]].
+note filed to see whether a button works. See [Building](Building).
