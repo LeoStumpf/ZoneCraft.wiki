@@ -1,8 +1,9 @@
 # ZoneCraft
 
-ZoneCraft turns a map into a **deduction board**. Each thing you learn about where something
-is becomes a **zone** — a coloured region defined by a simple geometric rule. Stack the zones as
-**layers** over OpenStreetMap, and the area it could be in shrinks to where it has to be.
+ZoneCraft builds map areas out of geometric rules. Each rule you add is a **zone** — a coloured
+region defined by one simple constraint, like *within 2 km of this point*, *closer to A than to
+B* or *above 800 m*. Stack the zones as **layers** over OpenStreetMap, and where they overlap is
+the area that satisfies all of them: *"inside the city, but more than 2 km from its border"*.
 
 There is **no login and no server**: every layer, object and setting lives in a local SQLite
 database on your phone. Android-first, iOS-ready, built with Flutter, free software under the
@@ -10,9 +11,10 @@ AGPL.
 
 ## For example
 
-1. *"They are within 2 km of the station."* — Add a **circle** there and set its radius.
-2. *"No, they are not."* — Press **Fill outside**. Now the zone is everywhere *except* that circle.
-3. Add a **layer per answer**. Where the colours overlap is what is left.
+1. *Within 2 km of the station* — add a **circle** there and set its radius.
+2. *More than 2 km from it* — press **Fill outside**. The zone becomes everything *except* that
+   circle.
+3. One **layer per rule**. Where the colours overlap is your area.
 
 ## Getting the app
 

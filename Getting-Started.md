@@ -22,8 +22,8 @@ Everything stays on the phone. There is no account, and nothing is uploaded.
 4. Press the layer's **switch** (the button beside Edit, on the bottom row). On a circles
    layer that switch is **Fill outside**: the zone is now everywhere *except* the circle.
    Press it again for **Fill inside**.
-5. Add a second layer for the next thing you learn. Where the colours overlap is what is
-   left.
+5. Add a second layer for the next rule. Where the colours overlap is the area that satisfies
+   both.
 
 ## How the screen is laid out
 

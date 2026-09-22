@@ -12,7 +12,7 @@ OpenStreetMap data, once, and draw it directly.
 
 | In the app | What it draws |
 |---|---|
-| **Circles layer** | *Everything within a distance of a point — "within 2 km of the station".* A true **geodesic** circle: the radius is in real-world metres and is accurate on the globe, which is why it looks like an ellipse at high latitudes on a web map, as it should. |
+| **Circles layer** | *Everything within a distance of a point — "within 2 km of the town hall".* A true **geodesic** circle: the radius is in real-world metres and is accurate on the globe, which is why it looks like an ellipse at high latitudes on a web map, as it should. |
 | **Nearest-point layer** | *Everywhere closer to one point than to any of the others. Two points split the map in half.* A Voronoi cell around a chosen **main** point; with two points it is the "closer to A than to B" half-plane. |
 | **Freehand line layer** | *Draw a line to cut an area in two, and keep one side.* A polyline you draw — point by point, or with your finger — that cuts an inclusion circle in two; the layer fills one half, Fill outside fills the other. |
 | **Freehand area layer** | *Draw any shape by hand and fill it.* A closed polygon; the layer fills the inside, Fill outside the outside. |

@@ -44,7 +44,7 @@ interchanges and drops the bus stops. The Elements list carries the same tick bo
 type's heading.
 
 **Line geometry is deliberately never fetched.** Routes proved unobtainable from the public
-API at any useful scale; stations are what a deduction needs.
+API at any useful scale, and the stations are what you build zones from anyway.
 
 ### A category of your own
 
